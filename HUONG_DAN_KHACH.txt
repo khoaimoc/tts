@@ -1,0 +1,37 @@
+TTS STUDIO VIP - HƯỚNG DẪN NHANH
+
+1. Cài đặt
+   - Giải nén file zip ra một thư mục cố định, ví dụ D:\TTS Studio VIP (không chạy thẳng trong file zip).
+   - Bấm đúp "Tao_bieu_tuong_Desktop.bat" để có biểu tượng ngoài Desktop (làm một lần).
+   - Mở tool bằng biểu tượng đó hoặc bấm đúp TTSStudioVIP.exe.
+
+2. Yêu cầu máy
+   - Windows 10/11 64-bit, nên có card NVIDIA (RTX 2060 trở lên, driver mới). Không có card NVIDIA vẫn chạy nhưng chậm.
+   - Ổ đĩa trống khoảng 15 GB.
+   - Có Internet ở lần chạy đầu: tool tự tải mô hình giọng nói (vài GB) một lần duy nhất.
+
+3. Kích hoạt
+   - Mở tool, cửa sổ "Kích hoạt" hiện MÃ MÁY (dạng ABCD-EFGH-IJKL-MNOP).
+   - Bấm "Sao chép" và gửi mã máy cho người bán.
+   - Người bán gửi lại KEY (bắt đầu bằng TSV1-). Dán vào ô "Nhập key", bấm KÍCH HOẠT.
+   - Có 3 loại key: Dùng thử 1 ngày, Gói tháng (1/3/6/12 tháng), Vĩnh viễn.
+   - Gia hạn hoặc nâng cấp: nhận key mới, mở 🔑 Bản quyền / nhập key ở thanh bên trái, dán và KÍCH HOẠT.
+   - Đổi máy hoặc cài lại Windows thì mã máy đổi: gửi mã mới cho người bán.
+
+4. Lưu ý
+   - Không chỉnh lùi đồng hồ máy tính khi dùng key có thời hạn: tool sẽ khóa.
+   - Giọng đã nhân bản nằm trong thư mục voices cạnh TTSStudioVIP.exe. Sao lưu thư mục này nếu muốn giữ.
+
+5. Dùng cùng Shot Builder
+   - Mở TTS Studio VIP trước (để chạy nền), rồi mở Shot Builder.
+   - Trong Shot Builder: bước 2 "Nối API tool giọng nội bộ" > bấm Kết nối > chọn giọng.
+   - Thanh bên trái TTS Studio VIP phải hiện "API Shot Builder ... sẵn sàng".
+   - Shot Builder chỉ đọc được khi TTS Studio VIP đã kích hoạt key.
+
+6. Chọn đúng bản theo card màn hình
+   - Card RTX 20xx, 30xx, 40xx, 50xx: dùng bản thường (TTSStudioVIP_x.x.x.zip).
+   - Card GTX 9xx, 10xx (ví dụ GTX 1060, 1070, 1080): dùng bản GTX10 (TTSStudioVIP_x.x.x_GTX10.zip).
+     Dùng nhầm bản thường thì tool vẫn chạy nhưng bằng CPU (rất chậm) và có thông báo trong khung log.
+   - Không có card NVIDIA: bản nào cũng chạy bằng CPU (chậm).
+   - Xem card: nhấn Win + R, gõ dxdiag, mở tab Display. Key dùng được cho cả 2 bản.
+
